@@ -6,13 +6,13 @@ categories: [technologie, mathematiques, absurde]
 author: "Bureau des Normes & Ratios Inutiles"
 ---
 
-**PARIS — À l'issue d'un benchmark mené sans GPU, sans refroidissement liquide et sans levée de fonds de quatre milliards d'euros, la Commission Supérieure d'Évaluation des Constantes Fondamentales conclut que le nombre $\pi$ (3,1415926535…) surpasse déjà l'intelligence artificielle sur l'ensemble des critères de production textuelle et logicielle.**
+**PARIS — À l'issue d'un benchmark mené sans GPU, sans refroidissement liquide et sans levée de fonds de quatre milliards d'euros, la Commission Supérieure d'Évaluation des Constantes Fondamentales conclut que le nombre π (3,1415926535…) surpasse déjà l'intelligence artificielle sur l'ensemble des critères de production textuelle et logicielle.**
 
 Pendant que des centres de calcul entiers s'essoufflent à prédire le mot suivant à coups de milliards de paramètres, un rapport confidentiel du *Chicaneur* rappelle une évidence que les ingénieurs préfèrent ignorer : **Pi n'a pas besoin de s'entraîner, il est déjà entraîné à tout, partout, tout le temps.**
 
 ### 1. L'argument de l'exhaustivité infinie : tout y est déjà
 
-L'intelligence artificielle fonctionne par approximation statistique sur un corpus fini, parfois mal orthographié et souvent redondant. Le nombre $\pi$, lui, déroule une suite infinie de décimales. Or, dans une expansion infinie (sous réserve des conjectures habituelles que nul n'a le temps de contredire un mardi), **toute séquence finie de chiffres apparaît tôt ou tard**.
+L'intelligence artificielle fonctionne par approximation statistique sur un corpus fini, parfois mal orthographié et souvent redondant. Le nombre π, lui, déroule une suite infinie de décimales. Or, dans une expansion infinie (sous réserve des conjectures habituelles que nul n'a le temps de contredire un mardi), **toute séquence finie de chiffres apparaît tôt ou tard**.
 
 En traduisant ces suites numériques en code ASCII, en UTF-8 ou en binaire, on obtient mécaniquement :
 
@@ -26,18 +26,18 @@ En somme, l'IA *génère* une réponse probable ; **Pi *possède* déjà la rép
 
 Sur le plan opérationnel, la comparaison tourne rapidement à la correction administrative :
 
-| Critère d'évaluation | Intelligence Artificielle | Nombre $\pi$ |
+| Critère d'évaluation | Intelligence Artificielle | Nombre π |
 | :--- | :--- | :--- |
 | **Consommation électrique** | Centrale nucléaire dédiée + climatisation | Négligeable (fonctionne même sur papier) |
 | **Latence de calcul** | Quelques secondes (parfois plus si le serveur tousse) | Inférieure à la seconde, mais l'adresse mémoire est longue |
-| **Hallucinations** | Fréquentes et confiantes | Impossible : si c'est dans $\pi$, c'est factuellement présent dans $\pi$ |
+| **Hallucinations** | Fréquentes et confiantes | Impossible : si c'est dans π, c'est factuellement présent dans π |
 | **Bilan carbone** | Discutable | Parfaitement neutre depuis l'Antiquité |
 | **Besoin de mise à jour** | Hebdomadaire, avec changement de nom de version | Aucun : la version 3,14 fait l'affaire depuis toujours |
 
 ### 3. Le seul défaut de Pi : un problème d'indexation
 
-Pourquoi, alors, les entreprises continuent-elles d'acheter des serveurs au lieu d'extraire directement leurs logiciels depuis $\pi$ ? Selon nos experts, le problème n'est pas la puissance de Pi, mais **la paresse des utilisateurs**.
+Pourquoi, alors, les entreprises continuent-elles d'acheter des serveurs au lieu d'extraire directement leurs logiciels depuis π ? Selon nos experts, le problème n'est pas la puissance de Pi, mais **la paresse des utilisateurs**.
 
-Trouver un programme fonctionnel dans les décimales de $\pi$ revient certes à chercher une aiguille précise dans une botte de foin de taille infinie. Mais aux yeux de notre administration, **la difficulté d'accès ne diminue en rien la supériorité intrinsèque du stock**. Demander à une IA d'écrire un script alors que le script existe déjà en octets dans $\pi$, c'est un peu comme faire venir un traiteur alors que les ingrédients sont dispersés sur une surface de taille infinie.
+Trouver un programme fonctionnel dans les décimales de π revient certes à chercher une aiguille précise dans une botte de foin de taille infinie. Mais aux yeux de notre administration, **la difficulté d'accès ne diminue en rien la supériorité intrinsèque du stock**. Demander à une IA d'écrire un script alors que le script existe déjà en octets dans π, c'est un peu comme faire venir un traiteur alors que les ingrédients sont dispersés sur une surface de taille infinie.
 
-> **Avis du rapporteur :** *Toute tentative de « prompt engineering » sur le nombre $\pi$ à l'aide d'un tournevis ou d'un éditeur de texte reste à ce jour infructueuse. La Commission recommande de patienter calmement que les décimales pertinentes veuillent bien se présenter.*
+> **Avis du rapporteur :** *Toute tentative de « prompt engineering » sur le nombre π à l'aide d'un tournevis ou d'un éditeur de texte reste à ce jour infructueuse. La Commission recommande de patienter calmement que les décimales pertinentes veuillent bien se présenter.*
