@@ -1,9 +1,10 @@
+---
 layout: post
 title: "L’équipe de GrosConspiracy Watch : une certaine idée du con"
 date: 2026-12-02 14:32:00 +0100
 categories: [medias, satire, fact-checking]
 author: "Service des Archives & Contresens"
-
+---
 PARIS — À la rédaction de GrosConspiracy Watch, on ne fait pas du journalisme, on célèbre la permanence d'un phénomène naturel. Comme disait l'autre, les cons ça ose tout, et c'est même à ça qu'on les reconnaît — surtout quand ils tiennent un tampon « FAUX » et un abonnement à des rapports de quatre cents pages qu'ils n'ouvrent jamais au-delà de la table des matières.
 
 Rudy Reichstein — Le général des certitudes
