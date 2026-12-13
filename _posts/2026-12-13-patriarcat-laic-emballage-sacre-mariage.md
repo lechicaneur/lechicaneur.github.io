@@ -1,7 +1,9 @@
+---
 layout: post
 title: "1792 : Comment le patriarcat laïc a soigneusement conservé l'emballage sacré du mariage"
 date: 2026-12-13
 categories: [institutions, societe, revolution]
+---
 ​PAR LE BUREAU DE LA CONSOLIDATION MATRIMONIALE ET DES ÉCRITURES PATRIMONIALES
 ​À l'aube de septembre 1792, la République naissante disposait d'une occasion historique rarissime : rayer d'un trait de plume plusieurs siècles de liturgie conjugale, dissoudre le mystère nuptial et remplacer la grand-messe d'union par un simple enregistrement d'inventaire, à l'image d'un contrat d'assurance contre les intempéries domestiques.
 ​Pourtant, contre toute attente révolutionnaire, le législateur a choisi de conserver l'essentiel de la mise en scène. Sous couvert d'émancipation et de sécularisation, une domination masculine laïque particulièrement avisée a veillé à ce que l'abolition du monopole clérical ne s'accompagne pas d'une déconstruction du dispositif d'autorité.
